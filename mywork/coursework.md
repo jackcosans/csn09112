@@ -42,3 +42,7 @@ configuring windows
 ping 10.0.1.1
 
 <img width="931" height="432" alt="image" src="https://github.com/user-attachments/assets/eb884250-13b3-4827-bf6a-8d0a7d7f2de8" />
+
+pfsense working 
+
+<img width="1429" height="687" alt="image" src="https://github.com/user-attachments/assets/c3033001-7316-4cb0-8574-fda02eaff82e" />
