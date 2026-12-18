@@ -3,10 +3,6 @@
 <img width="602" height="423" alt="image" src="https://github.com/user-attachments/assets/cc7f3e39-67c7-4a54-a09e-0a49cfb744f3" />
 
 
-starting pfsense
-
-<img width="1208" height="466" alt="image" src="https://github.com/user-attachments/assets/379c6704-9ab1-490a-a6c6-3caa46b38400" />
-
 pfsense Lan and OPT1 
 
 <img width="713" height="269" alt="image" src="https://github.com/user-attachments/assets/7f48a1dc-53d5-4e55-95ed-5dcfb6c8e913" />
@@ -63,4 +59,20 @@ checking wireshark
 
 snort version 
 
-<img width="722" height="249" alt="image" src="https://github.com/user-attachments/assets/dbe0ae02-0f37-40f4-887d-ccf47e82a529" />
+<img width="793" height="388" alt="image" src="https://github.com/user-attachments/assets/4d87b88a-7366-4ac5-bfa0-85289784bf2e" />
+
+set the DMZ as the protected network
+
+<img width="668" height="201" alt="image" src="https://github.com/user-attachments/assets/d40d9a24-2cf5-43d2-a301-cb4651d9868a" />
+
+snort working 
+
+<img width="647" height="125" alt="image" src="https://github.com/user-attachments/assets/e564119f-08bd-4a5b-afe5-a28463e0d2b3" />
+
+test pcap file 
+
+<img width="880" height="313" alt="image" src="https://github.com/user-attachments/assets/19013ea6-b729-4263-8b1c-b81f30ae3e07" />
+
+examining wireshark packets 
+
+<img width="1737" height="735" alt="image" src="https://github.com/user-attachments/assets/34406c92-d8d2-4954-a053-d41bbd1a2f85" />
