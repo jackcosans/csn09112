@@ -92,3 +92,20 @@ biggest tcp packets on the test pcap
 following the biggest packet 
 
 <img width="1206" height="574" alt="image" src="https://github.com/user-attachments/assets/f9d6c3a8-d5d0-45ca-8329-36229fed08b6" />
+
+port 5000 packets 
+
+<img width="1844" height="908" alt="image" src="https://github.com/user-attachments/assets/070cb289-d3b1-4c88-bdf2-29d4b6508c52" />
+
+tcp port 5001 detection 
+
+<img width="643" height="117" alt="image" src="https://github.com/user-attachments/assets/5e0cfe08-08ad-4958-a72c-8831ba2ef3d2" />
+
+8080 testing
+
+<img width="661" height="128" alt="image" src="https://github.com/user-attachments/assets/29413035-95fc-494b-9d16-d32a502edec0" />
+<img width="643" height="114" alt="image" src="https://github.com/user-attachments/assets/8aac2502-6d35-4893-83d8-ed25d0bad4cb" />
+
+setting up firewall rules on opt1 
+
+<img width="871" height="507" alt="image" src="https://github.com/user-attachments/assets/0386f1d1-92a3-483f-818e-23e66e3ffaa8" />
