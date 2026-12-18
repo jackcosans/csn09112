@@ -76,3 +76,10 @@ test pcap file
 examining wireshark packets 
 
 <img width="1737" height="735" alt="image" src="https://github.com/user-attachments/assets/34406c92-d8d2-4954-a053-d41bbd1a2f85" />
+
+tcp conversations 
+
+<img width="944" height="589" alt="image" src="https://github.com/user-attachments/assets/060b4ec8-3f75-44a9-b7db-7f15fb1c56ba" />
+
+
+the work above was completed on 17/12/16 between 5pm and 5 43 am  
