@@ -109,3 +109,7 @@ tcp port 5001 detection
 setting up firewall rules on opt1 
 
 <img width="871" height="507" alt="image" src="https://github.com/user-attachments/assets/0386f1d1-92a3-483f-818e-23e66e3ffaa8" />
+
+finished working here at 8pm friday 18/12/26 
+
+cannot continue collection evidence or creating anything as the apporto system has crashed as of 8pm and no time to contact IT 
