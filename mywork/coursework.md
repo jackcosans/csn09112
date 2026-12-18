@@ -1,34 +1,21 @@
+4 devices and 3 switches
 
-first step of setting up my botnet
+<img width="602" height="423" alt="image" src="https://github.com/user-attachments/assets/cc7f3e39-67c7-4a54-a09e-0a49cfb744f3" />
 
-<img width="531" height="376" alt="image" src="https://github.com/user-attachments/assets/962ac5fd-b132-4d7b-b1f1-0412f3eb1b7b" />
-
-
-adding pfsense
-
-
-<img width="508" height="356" alt="image" src="https://github.com/user-attachments/assets/794e40ef-1e73-49a6-8adb-d5d427c5ba5c" />
 
 starting pfsense
 
 <img width="1208" height="466" alt="image" src="https://github.com/user-attachments/assets/379c6704-9ab1-490a-a6c6-3caa46b38400" />
 
-
-lan address 
-
-<img width="709" height="335" alt="image" src="https://github.com/user-attachments/assets/e72fbce2-2283-4ceb-ab50-75cb76713b7a" />
-
 pfsense Lan and OPT1 
 
-<img width="706" height="283" alt="image" src="https://github.com/user-attachments/assets/5e5478ca-ab55-4d71-b6de-6291e4fcc619" />
+<img width="713" height="269" alt="image" src="https://github.com/user-attachments/assets/7f48a1dc-53d5-4e55-95ed-5dcfb6c8e913" />
+
 
 setting up the kali ip 
 
-<img width="720" height="306" alt="image" src="https://github.com/user-attachments/assets/49dcee1c-3eda-4313-a0ad-562f6c2ecee1" />
+<img width="732" height="199" alt="image" src="https://github.com/user-attachments/assets/c0cef512-7d35-42a0-99b0-6bfc606a587d" />
 
-ip of 10.0.0.10/24 and route 
-
-<img width="729" height="336" alt="image" src="https://github.com/user-attachments/assets/9ed96207-2b88-46c2-8d3a-7dd751b5ad78" />
 
 checking if it connects 
 
@@ -37,12 +24,43 @@ checking if it connects
 
 configuring windows 
 
-<img width="1143" height="853" alt="image" src="https://github.com/user-attachments/assets/33ed7f25-4c8c-421a-a080-16478ebdde4e" />
+<img width="705" height="731" alt="image" src="https://github.com/user-attachments/assets/6c41c650-9d03-4f6a-8fd5-b6241f9664c7" />
 
-ping 10.0.1.1
 
-<img width="931" height="432" alt="image" src="https://github.com/user-attachments/assets/eb884250-13b3-4827-bf6a-8d0a7d7f2de8" />
+ping 192.168.11.254
+
+<img width="650" height="164" alt="image" src="https://github.com/user-attachments/assets/587b0b96-c53b-4ed3-94e0-f3161998d10c" />
 
 pfsense working 
 
-<img width="1429" height="687" alt="image" src="https://github.com/user-attachments/assets/c3033001-7316-4cb0-8574-fda02eaff82e" />
+<img width="806" height="644" alt="image" src="https://github.com/user-attachments/assets/dccf5a12-9c8f-4d15-ab62-9a5ad9ff93fe" />
+
+
+pfsense login admin password pfsense
+
+<img width="853" height="719" alt="image" src="https://github.com/user-attachments/assets/dd42837a-1bad-4f81-b70b-d42455c90d5e" />
+
+
+checking interfaces are correct 
+
+<img width="1337" height="707" alt="image" src="https://github.com/user-attachments/assets/03eb12f1-fbcb-411d-96f8-6183a3f1d57a" />
+
+checking firewall rules 
+
+<img width="1224" height="564" alt="image" src="https://github.com/user-attachments/assets/f59451cd-7bfc-437a-918d-799f726afad8" />
+
+opt1 firewall rule 
+
+<img width="1435" height="680" alt="image" src="https://github.com/user-attachments/assets/5ac1e13f-b3ee-40b6-b9e4-edb0f60bab55" />
+
+starting wireshark 
+
+<img width="733" height="485" alt="image" src="https://github.com/user-attachments/assets/2eaa1318-f6cc-4e94-a2ef-0d6b02e40878" />
+
+checking wireshark 
+
+<img width="973" height="306" alt="image" src="https://github.com/user-attachments/assets/058bde3b-129d-4408-86b3-ab2a92391399" />
+
+snort version 
+
+<img width="722" height="249" alt="image" src="https://github.com/user-attachments/assets/dbe0ae02-0f37-40f4-887d-ccf47e82a529" />
