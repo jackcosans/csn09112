@@ -83,3 +83,12 @@ tcp conversations
 
 
 the work above was completed on 17/12/16 between 5pm and 5 43 am  
+
+
+biggest tcp packets on the test pcap 
+
+<img width="941" height="468" alt="image" src="https://github.com/user-attachments/assets/5b60f496-3d64-4f54-b86d-bb951c254ab9" />
+
+following the biggest packet 
+
+<img width="1206" height="574" alt="image" src="https://github.com/user-attachments/assets/f9d6c3a8-d5d0-45ca-8329-36229fed08b6" />
